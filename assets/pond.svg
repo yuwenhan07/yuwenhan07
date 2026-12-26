@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="204" viewBox="0 0 1280 204" role="img" aria-labelledby="title desc">
+  <title id="title">洄游 · A little pond</title>
+  <desc id="desc">Three fancy goldfish drift between lily pads. A small shoal gathers near the edge of the pond.</desc>
+  <defs>
+    <clipPath id="rim"><rect width="1280" height="204" rx="18"/></clipPath>
+    <linearGradient id="pool" x1="0" y1="0" x2=".8" y2=".38">
+      <stop stop-color="#103443"/><stop offset=".46" stop-color="#245661"/><stop offset=".77" stop-color="#417c7a"/><stop offset="1" stop-color="#174755"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#c8eed3" stop-opacity=".42"/><stop offset="1" stop-color="#9ddbd1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leaf" x2=".68" y2=".85">
+      <stop stop-color="#a6bd82"/><stop offset="1" stop-color="#519282"/>
+    </linearGradient>
+    <linearGradient id="petal" x2=".5" y2="1">
+      <stop stop-color="#fffbe5"/><stop offset=".6" stop-color="#ffcfbd"/><stop offset="1" stop-color="#ef8880"/>
+    </linearGradient>
+    <linearGradient id="tail" x1="0" y1=".3" x2="1" y2="0">
+      <stop stop-color="#fff4d1" stop-opacity=".55"/><stop offset=".65" stop-color="#fff2df" stop-opacity=".9"/><stop offset="1" stop-color="#ffb277"/>
+    </linearGradient>
+    <linearGradient id="silk" x2=".1" y2="1">
+      <stop stop-color="#ffd3a0"/><stop offset=".43" stop-color="#fffdef"/><stop offset=".86" stop-color="#fbe5cf"/><stop offset="1" stop-color="#d3a492"/>
+    </linearGradient>
+    <linearGradient id="red" x2=".12" y2="1">
+      <stop stop-color="#fb853c"/><stop offset=".53" stop-color="#ee4b20"/><stop offset="1" stop-color="#ba3527"/>
+    </linearGradient>
+    <linearGradient id="amber" x2=".1" y2="1">
+      <stop stop-color="#fff08a"/><stop offset=".39" stop-color="#ffc356"/><stop offset="1" stop-color="#f37835"/>
+    </linearGradient>
+    <g id="pad">
+      <path fill="#092f3c" opacity=".35" transform="translate(1 10)" d="M1 0 29-28C-5-64-63-11-34 27 1 69 66 21 34-22Z"/>
+      <path fill="url(#leaf)" d="M1 0 29-28C-5-64-63-11-34 27 1 69 66 21 34-22Z"/>
+      <path stroke="#d9e2a4" stroke-width="1.1" opacity=".46" fill="none" d="M2 1L-30-24M-15-12l-3-15M0-1l-4-35M1-1l17-30M0 0l-37 6m36-5-20 25m21-25 5 37M2 0l26 23M6 0l29 3M12 10l4 11"/>
+      <ellipse cx="-26" cy="-7" rx="3" ry="2.5" fill="#e8f4cf" opacity=".75"/>
+      <circle cx="-20" cy="-5" r="1.2" fill="#faffdc"/>
+    </g>
+    <path id="petal-shape" fill="url(#petal)" stroke="#f7c3a8" stroke-width=".5" d="M0 0Q-15-15 0-36 14-15 0 0"/>
+    <g id="blossom">
+      <use xlink:href="#petal-shape"/><use xlink:href="#petal-shape" transform="rotate(45)"/>
+      <use xlink:href="#petal-shape" transform="rotate(90)"/><use xlink:href="#petal-shape" transform="rotate(135)"/>
+      <use xlink:href="#petal-shape" transform="rotate(180)"/><use xlink:href="#petal-shape" transform="rotate(225)"/>
+      <use xlink:href="#petal-shape" transform="rotate(270)"/><use xlink:href="#petal-shape" transform="rotate(315)"/>
+    </g>
+    <g id="lily">
+      <use xlink:href="#blossom"/><use xlink:href="#blossom" transform="rotate(22.5) scale(.74)"/>
+      <use xlink:href="#blossom" transform="scale(.49)"/><circle fill="#edac44" r="7"/><circle fill="#ffea85" r="4"/>
+    </g>
+    <g id="fan">
+      <path fill="url(#tail)" d="M3 1C-22 2-53-29-91-25-70-44-37-44-10-21Q-4-15 3 1Z"/>
+      <path fill="url(#tail)" d="M4 0C-18-1-43 17-74 18Q-97 18-111 38C-74 29-47 67-15 25Q-7 13 4 0Z"/>
+      <path fill="url(#tail)" d="M1 1C-22-7-41-12-58-6Q-68 1-87-1C-51 22-31 9 1 1Z" opacity=".63"/>
+      <path fill="none" stroke="#fff5da" opacity=".76" d="M-2-3Q-40-37-82-27M-2-4Q-39-45-73-32M-4 5C-40 27-63 13-95 31M-5 6C-42 40-68 20-96 34M-5 7Q-27 41-69 36M-2 2Q-43-7-70 3"/>
+    </g>
+    <path id="arm" fill="url(#tail)" d="M3 0C-9 1-24 15-27 34Q-1 31 3 0Z"/>
+    <path id="body" d="M-2-5C24-10 32-34 71-31 93-31 112-14 112 0 112 13 93 30 69 29 36 28 25 7-2 5Z"/>
+    <g id="fish">
+      <g class="tail"><use xlink:href="#fan"/></g>
+      <g transform="translate(79 18)"><g class="fin"><use xlink:href="#arm"/></g></g>
+      <g transform="translate(77 -19) scale(1 -1)"><g class="fin"><use xlink:href="#arm"/></g></g>
+      <use xlink:href="#body" fill="url(#silk)"/>
+    </g>
+    <g id="features">
+      <path fill="#ffecd6" opacity=".58" d="M8-1Q32-3 50-10L70-5Q52-5 28 2Z"/>
+      <path stroke="#b65331" stroke-width="1.2" d="M80-24q-10 5-10 15m10 32q-10-5-10-15" opacity=".5" fill="none"/>
+      <g fill="#1e2532" stroke="#ffcb8f" stroke-width="2">
+        <circle cx="96" cy="-18.4" r="4.5"/><circle cx="96" cy="17.7" r="4.5"/>
+      </g>
+      <g fill="#fff"><circle cx="97.5" cy="-19.4" r="1.3"/><circle cx="97.5" cy="16.7" r="1.3"/></g>
+      <path d="M111-4q-4 5 0 8" stroke="#b84b27" stroke-width="1.3" fill="none"/>
+    </g>
+    <g id="ripple" fill="none" stroke="#d6f7dc">
+      <ellipse rx="35" ry="20" opacity=".42"/>
+      <path opacity=".54" d="M-44-13C-30-34 22-34 41-16M-26 25Q22 35 47 11M-52 18q-12-13-6-24M20-35q24 5 34 17"/>
+    </g>
+    <path id="minnow" d="M0 0Q4-7 15-3L34 1 42-4 40 1 42 7 33 2Q3 10 0 0Z"/>
+    <g id="shoal" fill="#a5dcce">
+      <use xlink:href="#minnow" transform="translate(0 37) rotate(6) scale(.8)"/>
+      <use xlink:href="#minnow" transform="translate(54 40) rotate(9) scale(.78)"/>
+      <use xlink:href="#minnow" transform="translate(32 68) rotate(-7) scale(1.1)"/>
+      <use xlink:href="#minnow" transform="translate(63 12) rotate(18) scale(.92)"/>
+      <use xlink:href="#minnow" transform="translate(126 27) rotate(20) scale(.78)"/>
+      <use xlink:href="#minnow" transform="translate(104 62) rotate(3) scale(.93)"/>
+    </g>
+    <pattern id="glints" width="272" height="116" patternUnits="userSpaceOnUse" fill="#c4e7c3" opacity=".51">
+      <circle cx="40" cy="20" r="2"/><circle cx="48" cy="25" r="1"/><circle cx="225" cy="56" r="1.4"/>
+      <circle cx="124" cy="78" r="1.4"/><circle cx="107" cy="55" r="1.2"/><circle cx="202" cy="10" r="1.6"/>
+      <circle cx="148" cy="29" r="1.9"/><circle cx="260" cy="38" r=".82"/><circle cx="162" cy="92" r=".93"/>
+    </pattern>
+    <style>
+      @keyframes wave{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(7deg)}}
+      @keyframes drift{0%,100%{transform:translate(-18px,3px) rotate(-3deg)}50%{transform:translate(28px,-4px) rotate(3deg)}}
+      @keyframes rings{0%{transform:scale(.45);opacity:0}25%{opacity:.78}100%{transform:scale(1.7);opacity:0}}
+      @media (prefers-reduced-motion:no-preference){
+        .tail{animation:wave 2.8s ease-in-out infinite}
+        .fin{animation:wave 1.8s ease-in-out infinite reverse}
+        .glide{animation:drift 13s ease-in-out infinite}
+        .slow{animation-duration:17s;animation-delay:-5s}
+        .quick{animation-duration:9s;animation-delay:-3s}
+        .ring{animation:rings 6s linear infinite}
+        .echo{animation-delay:-3s}
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#rim)">
+    <rect width="1280" height="204" fill="url(#pool)"/>
+    <ellipse fill="url(#light)" cx="617" cy="-12" rx="488" ry="223"/>
+    <path fill="#9bd4bf" opacity=".12" d="M226 0h167L154 204H35zm218 0h47L249 204h-31zm335 0h155L646 204H430zm207 0h72L778 204H647Z"/>
+    <path fill="#072d38" opacity=".32" d="M0 80q185-21 338 98t348 0q138-81 331-38t263-35v99H0Z"/>
+    <path fill="#072d38" opacity=".25" d="M0 9q92 117 344 163t307 0q226-73 322 5t307-60v87H0Z"/>
+    <rect width="1280" height="204" fill="url(#glints)"/>
+    <g opacity=".65" fill="none" stroke="#aadcca" stroke-width="1.4">
+      <circle cx="575" cy="81" r="3"/><circle cx="583" cy="69" r="5"/><circle cx="591" cy="77" r="1.8"/>
+      <circle cx="884" cy="33" r="4"/><circle cx="894" cy="41" r="2.3"/><circle cx="886" cy="49" r="2"/>
+      <circle cx="225" cy="152" r="5"/><circle cx="215" cy="160" r="2.4"/>
+    </g>
+    <g transform="translate(564 93)"><g class="ring"><use xlink:href="#ripple"/></g></g>
+    <g transform="translate(890 42) scale(.7)"><g class="ring echo"><use xlink:href="#ripple"/></g></g>
+    <g transform="translate(198 9) rotate(10)"><g class="glide slow" opacity=".54"><use xlink:href="#shoal"/></g></g>
+    <g transform="translate(1157 188) rotate(188) scale(.86)"><g class="glide quick" opacity=".5"><use xlink:href="#shoal"/></g></g>
+    <g transform="translate(435 108) rotate(-13)">
+      <g class="glide">
+        <use xlink:href="#body" transform="translate(-6 21)" opacity=".25" fill="#0a2632"/>
+        <use xlink:href="#fish"/>
+        <path d="M-7-2Q17-7 38-22L43-10 32 0q-6 11-18 5L-7 3Z" fill="url(#red)"/>
+        <path d="M47-26C59-32 72-34 86-28 68-26 78-6 61-9 45-9 55-21 47-26M40 19C50 4 67 2 68 14 66 22 72 24 76 28Q58 32 40 19Z" fill="url(#red)"/>
+        <path d="M76-5C80-16 88-24 99-17Q113-6 109 5C101 21 85 11 89 7 82 7 74 4 76-5Z" fill="url(#red)"/>
+        <use xlink:href="#features"/>
+      </g>
+    </g>
+    <g transform="translate(743 126) rotate(194) scale(.91)">
+      <g class="glide slow">
+        <use xlink:href="#body" transform="translate(8 -21)" opacity=".24" fill="#0a2632"/>
+        <use xlink:href="#fish"/>
+        <path d="M75-1Q74-16 87-18 100-22 107-10 113 3 101 12 91 23 81 13 76 9 75-1Z" fill="url(#red)"/>
+        <use xlink:href="#features"/>
+      </g>
+    </g>
+    <g transform="translate(989 61) rotate(166) scale(.63)">
+      <g class="glide quick">
+        <use xlink:href="#body" transform="translate(5 -23)" opacity=".22" fill="#0a2632"/>
+        <use xlink:href="#fish"/><use xlink:href="#body" fill="url(#amber)"/><use xlink:href="#features"/>
+      </g>
+    </g>
+    <g>
+      <use xlink:href="#pad" transform="translate(20 26) scale(2.1) rotate(113)"/>
+      <use xlink:href="#pad" transform="translate(140 -12) scale(1.3) rotate(122)"/>
+      <use xlink:href="#pad" transform="translate(7 142) scale(1.35) rotate(62)"/>
+      <use xlink:href="#pad" transform="translate(101 108) rotate(-12)"/>
+      <use xlink:href="#pad" transform="translate(166 87) scale(.46)"/>
+      <use xlink:href="#lily" transform="translate(97 53) rotate(-6) scale(1.27)"/>
+      <use xlink:href="#pad" transform="translate(147 202) rotate(-116) scale(.77)"/>
+      <use xlink:href="#pad" transform="translate(1270 7) scale(1.65) rotate(194)"/>
+      <use xlink:href="#pad" transform="translate(1168 54) scale(.95) rotate(170)"/>
+      <use xlink:href="#pad" transform="translate(1252 167) scale(2.2) rotate(-113)"/>
+      <use xlink:href="#pad" transform="translate(1144 210) scale(1.19) rotate(236)"/>
+      <use xlink:href="#lily" transform="translate(1198 118) rotate(18) scale(.89)"/>
+    </g>
+  </g>
+</svg>

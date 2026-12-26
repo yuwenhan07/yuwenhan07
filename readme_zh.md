@@ -1,83 +1,85 @@
-<!--
- * @Author: Wenhan Yu
- * @LastEditTime: 2025-07-20 10:26:19
- * @Date: 2025-07-20 08:23:48
- * @Version: 1.0
- * @Description: 
--->
-<!-- GitHub Profile README -->
-
-<h1 align="center">你好 👋，我是俞文瀚</h1>
+![俞文瀚 · Wenhan Yu · 北京航空航天大学](./assets/lake.svg)
 
 <p align="center">
-🎓 学生 @ <strong>北京航空航天大学 (BUAA)</strong><br>
-📚 信息与计算科学（强基计划）<br>
-🏫 人工智能学院<br>
-🔬 <strong>语言计算与序列分析组</strong>组员，组长为<strong><a href="https://shalei120.github.io">沙磊教授</a></strong><br>
+  <a href="./readme.md"><strong>English</strong></a> &nbsp; · &nbsp;
+  <a href="https://scholar.google.com/citations?user=bp2SG9MAAAAJ">Google Scholar</a> &nbsp; · &nbsp;
+  <a href="mailto:yuwenhan@buaa.edu.cn">邮箱</a>
 </p>
 
----
+我是**俞文瀚**，北京航空航天大学人工智能学院 **2026 级硕士研究生**。<br>
+我在[语言计算与序列分析组](https://github.com/Lesca-Group)做研究，导师是[沙磊教授](https://shalei120.github.io/)。
 
-### 🔍 关于我
+我关注**多模态推理与智能体**。在**百度**实习时，我研究如何让模型指出论文中支持答案的图表和段落。最近，我在做视频剪辑智能体，让它回看自己剪出的片子，找出问题再动手修改。
 
-- 👋 我对**大语言模型（LLMs）**及其在**垂直领域**中的实际应用充满热情。
-- 🔬 在 **沙磊** 教授的指导下，我专注于模型部署、实际应用和性能提升。
-- 💡 我的研究兴趣包括 **自然语言处理（NLP）**、**多模态学习**、**基础模型优化** 和 **高效推理**。
-- 🌱 我正在不断提升在 **深度学习**、**模型压缩** 和 **AI系统工程** 方面的能力。
+## 科研与论文
 
----
+**[SciEGQA](https://arxiv.org/abs/2511.15090 "SciEGQA · A Dataset for Scientific Evidence-Grounded Question Answering and Reasoning · Accepted to the KDD 2027 Datasets and Benchmarks Track")** &nbsp; `KDD 2027 · D&B` &nbsp; [示例](https://yuwenhan07.github.io/SciEGQA-project/#examples) · [代码](https://github.com/yuwenhan07/SciEGQA)<br>
+模型答对了，依据也找对了吗？我们在论文原页上框出支持答案的区域，用 [1,623 组问答](https://huggingface.co/datasets/Yuwh07/SciEGQA-Bench)分别评估模型能否答对问题、找准证据。
 
-### 🧠 科研与项目
+**[VIVID](https://arxiv.org/abs/2611.20688 "VIVID · A Visual Harness for Agentic Video Editing")** &nbsp; `预印本 · 2026` &nbsp; [代码](https://github.com/yuwenhan07/VIVID) · [剪辑案例](https://github.com/yuwenhan07/VIVID#results)<br>
+VIVID 让编程智能体查看素材、剪辑并回看成片。接入 VIVID 后，无需额外训练，Codex 在 AgenticVBench 的 100 项任务上平均得分从 **38.4% 提升到 58.6%**。
 
-- 📄 研究实习 @ [**Language Computing & Sequence Analysis Group**](https://github.com/Lesca-Group)
-- **💻 参与 / 完成 / 正在进行的项目：**
-  - 🔗 [LawLLM-cupl-buaa](https://github.com/yuwenhan07/LawLLM-cupl-buaa): 一个构建法律大语言模型并探索其应用的协作项目。
-  - 🔗 [MSLR-Bench](https://github.com/yuwenhan07/MSLR-Bench): AAAI 2026中稿论文，提出了MSLR Bench，采用IRAC框架评测LLM的Law Reasoning能力。
-  - 🔗 [KG_TCM](https://github.com/yuwenhan07/KG_TCM): 中医药知识图谱的构建与应用，重点在结构化信息提取。
-  - 🔗 [BUAA-Image-processing-and-stylization](https://github.com/yuwenhan07/BUAA-Image-processing-and-stylization): 一个关于图像处理与风格迁移任务的实验项目。
+**[MSLR](https://arxiv.org/abs/2511.07979 "Benchmarking Multi-Step Legal Reasoning and Analyzing Chain-of-Thought Effects in Large Language Models")** &nbsp; `IP&M · 2027` &nbsp; [期刊](https://doi.org/10.1016/j.ipm.2026.105030 "Information Processing & Management · Vol. 64, Issue 1 · January 2027") · [代码与数据](https://github.com/yuwenhan07/MSLR-Bench)<br>
+判决结果相同，推理过程也可能完全不同。我们用 1,389 份中文内幕交易裁判文书，逐步检查模型如何识别争点、选择规则并分析案情。
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yuwenhan07&repo=LawLLM-cupl-buaa)](https://github.com/yuwenhan07/LawLLM-cupl-buaa)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yuwenhan07&repo=MSLR-Bench&cache_seconds=1)](https://github.com/yuwenhan07/MSLR-Bench)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yuwenhan07&repo=KG_TCM)](https://github.com/yuwenhan07/KG_TCM)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yuwenhan07&repo=BUAA-Image-processing-and-stylization)](https://github.com/yuwenhan07/BUAA-Image-processing-and-stylization)
+**[Video-MSR](https://arxiv.org/abs/2601.09430 "Video-MSR · Benchmarking Multi-hop Spatial Reasoning Capabilities of MLLMs")** &nbsp; `预印本 · 2026`<br>
+在 3,052 段室内视频中，我们追踪多步空间推理的错误。比如第一步就认错了参照物，后面的定位和路线判断会怎样受影响？
 
----
+**[Hallucination-R1](https://arxiv.org/abs/2609.21227 "Hallucination-R1 · Robustness-Oriented Paraphrase Generation for Factual Consistency")** &nbsp; `预印本 · 2026`<br>
+同一个问题，为什么换个说法就答错了？我们训练模型在保留原意的前提下改写问题，找出容易引发事实性幻觉的问法。
 
-### 📫 联系方式
+<details>
+<summary><strong>另两篇关于检索的合作论文</strong></summary>
 
-- 📨 邮箱: **yuwenhan@buaa.edu.cn**
-- 📄 Github: [wenhan Yu](https://github.com/yuwenhan07)
-- 🔗  [Google Scholar](https://scholar.google.com/citations?hl=zh-CN&user=bp2SG9MAAAAJ) | [BUAA Profile](https://www.buaa.edu.cn/)
+- **[CMRAG](https://arxiv.org/abs/2509.02123 "CMRAG · Co-modality-based visual document retrieval and question answering")** · ICLR 2026 Workshop on Multimodal Intelligence · [代码](https://github.com/WangWarrenChen/CMRAG)<br>
+  同时利用页面图像和解析出的文本，检索能回答问题的文档。
+- **[MVRAG](https://arxiv.org/abs/2404.12879 "Unlocking Multi-View Insights in Knowledge-Dense Retrieval-Augmented Generation")** · [IEEE TASLP 2025](https://doi.org/10.1109/TASLPRO.2025.3622944)<br>
+  从不同的专业视角改写同一个检索问题，用于查找相关的法律案例和医学病例。
 
----
+</details>
 
-### ⚙️ GitHub 数据统计
+## 个人开发
+
+**[映框 · Frame Studio](https://github.com/yuwenhan07/frame-studio)**  `macOS`  [Windows 预览](https://github.com/yuwenhan07/frame-studio/releases/tag/v0.12.0-windows.1)<br>
+我做了一个能为照片选纸色的装裱工具。映框根据照片边缘的颜色和明暗推荐卡纸，支持逐张微调和本地批量导出。我从 Mac 版的 17 款模板里选了三款，把页首那片湖做成了邮票、色卡和胶片。
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yuwenhan07&theme=dracula" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yuwenhan07&theme=github" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yuwenhan07&theme=github" />
-  </picture>
-    <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=yuwenhan07&layout=compact&theme=dracula&hide_title=0" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=yuwenhan07&layout=compact&theme=github&hide_title=0" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuwenhan07&layout=compact&theme=github&hide_title=0" />
-  </picture>
+  <a href="./assets/dawn.jpg"><img src="./assets/dawn.jpg" width="32%" alt="晨光，邮票画框"></a>
+  <a href="./assets/dusk.jpg"><img src="./assets/dusk.jpg" width="32%" alt="暮色，从画面提取五种颜色的圆形色卡"></a>
+  <a href="./assets/night.jpg"><img src="./assets/night.jpg" width="32%" alt="月夜，35 毫米胶片画框"></a>
 </p>
 
+**词间 · Wordloom** &nbsp; `Chrome / Edge`<br>
+读英文网页或论文时，点一下生词，就能在原词上方看到符合语境的中文释义。标注会跟随 PDF 缩放，也能随原文导出。
 
+**听课助手 · Lecture Notes** &nbsp; `Web / Xmind`<br>
+把课堂回放整理成交互式思维导图。复习时，如果推导中间有一步没看懂，点一下时间就能回到老师讲这一步的地方。
 
+<details>
+<summary><strong>早期项目与北航学习资源</strong></summary>
 
----
+本科时我在北航读信息与计算科学（强基计划），这里收录了那时做的几个项目和整理的资料。
 
-### 🌟 座右铭
+- [北航本科毕业设计模板](https://github.com/yuwenhan07/BUAA-Undergraduate-Thesis-Template) · 开题、中期和毕业论文的 Word 与 LaTeX 模板。
+- [LawLLM](https://github.com/yuwenhan07/LawLLM-cupl-buaa) · 与中国政法大学合作，探索法律文书处理和判决预测。
+- [KG_TCM](https://github.com/yuwenhan07/KG_TCM) · 用信息抽取方法构建中医药知识图谱。
+- [图像处理与风格化](https://github.com/yuwenhan07/BUAA-Image-processing-and-stylization) · 早期尝试的滤镜与图像风格化工具。
 
-> **“存志，守拙”**
->
+</details>
+
+## 研究之外
+
+**洄游 · Aquarium** &nbsp; `iPad / Metal`<br>
+我给 iPad 做了一缸安静的鱼。撒几颗饵，看金鱼转身、用胸鳍减速，再慢慢浮到水面。页首印章里的那条小鱼，在这里也有了同伴。
+
+![为主页画的一方小池塘，灵感来自我做的 iPad 鱼缸「洄游」](./assets/pond.svg)
+
+<details>
+<summary>贡献图里还住着一条贪吃蛇</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuwenhan07/yuwenhan07/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yuwenhan07/yuwenhan07/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/yuwenhan07/yuwenhan07/output/github-contribution-grid-snake.svg">
+  <img alt="贪吃蛇游过我的 GitHub 贡献图" src="https://raw.githubusercontent.com/yuwenhan07/yuwenhan07/output/github-contribution-grid-snake.svg">
 </picture>
+
+</details>

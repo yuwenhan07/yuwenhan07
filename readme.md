@@ -1,85 +1,85 @@
-<!--
- * @Author: Wenhan Yu
- * @LastEditTime: 2025-07-20 10:26:09
- * @Date: 2025-07-20 08:23:48
- * @Version: 1.0
- * @Description: 
--->
-<!-- GitHub Profile README -->
-
-<h1 align="center">Hi there 👋, I'm Wenhan Yu</h1>
-<p align="center"><a href="./readme_zh.md">查看中文主页</a></p>
+![Wenhan Yu · 俞文瀚 · Beihang University](./assets/lake.svg)
 
 <p align="center">
-🎓 Student @ <strong>Beihang University (BUAA)</strong><br>
-📚 Major in <strong>Information and Computing Science</strong> (Strong Foundation Program)<br>
-🏫 School of Artificial Intelligence<br>
-🔬 Researcher in the <strong>Language Computing and Sequence Analysis Group</a></strong>, led by Prof. <strong><a href="https://shalei120.github.io">Sha Lei</strong></a><br>
+  <a href="./readme_zh.md"><strong>中文</strong></a> &nbsp; · &nbsp;
+  <a href="https://scholar.google.com/citations?user=bp2SG9MAAAAJ">Google Scholar</a> &nbsp; · &nbsp;
+  <a href="mailto:yuwenhan@buaa.edu.cn">Email</a>
 </p>
 
----
+I’m **Wenhan Yu** (俞文瀚), a master’s student in the School of Artificial Intelligence at **Beihang University** (2026 cohort).<br>
+I’m advised by [Prof. Lei Sha](https://shalei120.github.io/) in the [Language Computing and Sequential Data Analysis Group](https://github.com/Lesca-Group).
 
-<!-- ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=yuwenhan07&count_private=0&theme=dracula&hide_title=false&include_all_commits=true&show_icons=true&card_width=100)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yuwenhan07&layout=compact&theme=dracula&hide_title=0) -->
+I study **multimodal reasoning and AI agents**. During my internship at **Baidu**, I worked on linking answers to specific figures and passages in scientific papers. My recent work gives coding agents tools to review and revise their own video edits.
 
+## Research
 
+**[SciEGQA](https://arxiv.org/abs/2511.15090 "SciEGQA · A Dataset for Scientific Evidence-Grounded Question Answering and Reasoning · Accepted to the KDD 2027 Datasets and Benchmarks Track")** &nbsp; `KDD 2027 · D&B` &nbsp; [Demo](https://yuwenhan07.github.io/SciEGQA-project/#examples) · [Code](https://github.com/yuwenhan07/SciEGQA)<br>
+Can a model point to the evidence for its answer? Our [benchmark of 1,623 questions](https://huggingface.co/datasets/Yuwh07/SciEGQA-Bench) scores answer accuracy and evidence localization separately on scientific papers.
 
-### 🔍 About Me
+**[VIVID](https://arxiv.org/abs/2611.20688 "VIVID · A Visual Harness for Agentic Video Editing")** &nbsp; `Preprint · 2026` &nbsp; [Code](https://github.com/yuwenhan07/VIVID) · [Examples](https://github.com/yuwenhan07/VIVID#results)<br>
+VIVID lets coding agents inspect footage, edit it and review the result. On 100 AgenticVBench tasks, Codex averaged **58.6% with VIVID**, up from **38.4%** without it. No additional training was needed.
 
-- 👋 I'm passionate about **large language models (LLMs)** and their practical applications in** vertical domains**.
-- 🔬 Under the supervision of Prof. **Sha Lei**, I focus on model deployment, real-world application, and performance enhancement.
-- 💡 My research interests include **natural language processing(NLP)**, **multimodal learning**, **foundation model optimization**, and **efficient inference**.
-- 🌱 I am continuously improving my skills in **deep learning**, **model compression**, and **AI system engineering**.
+**[MSLR](https://arxiv.org/abs/2511.07979 "Benchmarking Multi-Step Legal Reasoning and Analyzing Chain-of-Thought Effects in Large Language Models")** &nbsp; `IP&M · 2027` &nbsp; [Journal](https://doi.org/10.1016/j.ipm.2026.105030 "Information Processing & Management · Vol. 64, Issue 1 · January 2027") · [Code & data](https://github.com/yuwenhan07/MSLR-Bench)<br>
+We used 1,389 Chinese insider trading judgments to check each step in a model’s legal reasoning, from identifying the issue to applying the rule to the facts.
 
----
+**[Video-MSR](https://arxiv.org/abs/2601.09430 "Video-MSR · Benchmarking Multi-hop Spatial Reasoning Capabilities of MLLMs")** &nbsp; `Preprint · 2026`<br>
+Can a model plan a route if it picked the wrong landmark? We traced errors across multiple steps of spatial reasoning in a benchmark built from 3,052 indoor videos.
 
-### 🧠 Research & Projects
+**[Hallucination-R1](https://arxiv.org/abs/2609.21227 "Hallucination-R1 · Robustness-Oriented Paraphrase Generation for Factual Consistency")** &nbsp; `Preprint · 2026`<br>
+The same question, phrased differently, can turn a correct answer into a hallucination. We trained a model to generate paraphrases that reveal this inconsistency without changing the meaning.
 
-- 📄 Research Internship @ [**Language Computing & Sequence Analysis Group**](https://github.com/Lesca-Group)
-- **💻 Participated / Completed / Ongoing Projects:**
-  - 🔗 [LawLLM-cupl-buaa](https://github.com/yuwenhan07/LawLLM-cupl-buaa): A collaborative effort to build legal large language models and explore their applications.
-  - 🔗 [MSLR-Bench](https://github.com/yuwenhan07/MSLR-Bench): MSLR (Multi-Step-Reasoning-Trace) is a Chinese benchmark for evaluating large language models’ legal reasoning in case analysis and judgment prediction. 
-  - 🔗 [KG_TCM](https://github.com/yuwenhan07/KG_TCM): Construction and application of a knowledge graph for traditional Chinese medicine, focusing on structured information extraction.
-  - 🔗 [BUAA-Image-processing-and-stylization](https://github.com/yuwenhan07/BUAA-Image-processing-and-stylization): An experimental project on image processing and style transfer tasks.
+<details>
+<summary><strong>Retrieval research with collaborators</strong></summary>
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yuwenhan07&repo=LawLLM-cupl-buaa)](https://github.com/yuwenhan07/LawLLM-cupl-buaa)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yuwenhan07&repo=MSLR-Bench&cache_seconds=1)](https://github.com/yuwenhan07/MSLR-Bench)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yuwenhan07&repo=KG_TCM)](https://github.com/yuwenhan07/KG_TCM)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yuwenhan07&repo=BUAA-Image-processing-and-stylization)](https://github.com/yuwenhan07/BUAA-Image-processing-and-stylization)
+- **[CMRAG](https://arxiv.org/abs/2509.02123 "CMRAG · Co-modality-based visual document retrieval and question answering")** · ICLR 2026 Workshop on Multimodal Intelligence · [Code](https://github.com/WangWarrenChen/CMRAG)<br>
+  We combine signals from page images and extracted text to find relevant documents.
+- **[MVRAG](https://arxiv.org/abs/2404.12879 "Unlocking Multi-View Insights in Knowledge-Dense Retrieval-Augmented Generation")** · [IEEE TASLP 2025](https://doi.org/10.1109/TASLPRO.2025.3622944)<br>
+  We rewrite a query from several expert perspectives to retrieve legal and medical cases.
 
----
+</details>
 
-### 📫 Get in Touch
+## Things I build
 
-- 📨 Email: **yuwenhan@buaa.edu.cn**
-- 📄 Github: [wenhan Yu](https://github.com/yuwenhan07)
-- 🔗  [Google Scholar](https://scholar.google.com/citations?hl=zh-CN&user=bp2SG9MAAAAJ) | [BUAA Profile](https://www.buaa.edu.cn/)
-
----
-
-### ⚙️ GitHub Stats
+**[Frame Studio · 映框](https://github.com/yuwenhan07/frame-studio)**  `macOS`  [Windows preview](https://github.com/yuwenhan07/frame-studio/releases/tag/v0.12.0-windows.1)<br>
+I built a photo framing app that suggests a mat color from the edges of each photo. The Mac version offers 17 templates, per-photo adjustments and local batch export. Here’s the lake above as a stamp, a color palette and a strip of film.
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yuwenhan07&theme=dracula" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yuwenhan07&theme=github" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yuwenhan07&theme=github" />
-  </picture>
-    <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=yuwenhan07&theme=dracula&hide_title=0" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=yuwenhan07&theme=github&hide_title=0" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuwenhan07&theme=github&hide_title=0" />
-  </picture>
+  <a href="./assets/dawn.jpg"><img src="./assets/dawn.jpg" width="32%" alt="Dawn in a perforated postage stamp frame"></a>
+  <a href="./assets/dusk.jpg"><img src="./assets/dusk.jpg" width="32%" alt="Five colors sampled from the sunset illustration"></a>
+  <a href="./assets/night.jpg"><img src="./assets/night.jpg" width="32%" alt="Moonlight in a 35 mm film frame"></a>
 </p>
 
----
+**Wordloom · 词间** &nbsp; `Chrome / Edge`<br>
+When I click a word in a paper or on a web page, a Chinese definition appears just above it. The PDF reader keeps annotations in place as I zoom and can export a marked-up copy.
 
-### 🌟 Motto
+**Lecture Notes · 听课助手** &nbsp; `Web / Xmind`<br>
+I turn lecture recordings into interactive maps. Each step of a derivation links back to the moment it was explained, so I can replay just the part I missed.
 
-> **“Stay hungry. Stay foolish.”**
+<details>
+<summary><strong>Earlier projects and student resources</strong></summary>
+
+I studied Information and Computing Science in Beihang’s Strong Foundation Program. Here are a few projects and resources from my undergraduate years.
+
+- [Beihang thesis templates](https://github.com/yuwenhan07/BUAA-Undergraduate-Thesis-Template) · Word and LaTeX templates for the proposal, progress report and final thesis.
+- [LawLLM](https://github.com/yuwenhan07/LawLLM-cupl-buaa) · A collaboration between CUPL and Beihang on legal document analysis and judgment prediction.
+- [KG_TCM](https://github.com/yuwenhan07/KG_TCM) · A knowledge graph for traditional Chinese medicine.
+- [Image processing and stylization](https://github.com/yuwenhan07/BUAA-Image-processing-and-stylization) · Early experiments with filters and image effects.
+
+</details>
+
+## After hours
+
+**Aquarium · 洄游** &nbsp; `iPad / Metal`<br>
+I built a quiet aquarium for my iPad. Drop in a few pellets and watch a goldfish turn, slow down with its fins and rise to the surface. The fish in the red seal next to my name has company down here.
+
+![A miniature pond drawn for this page, inspired by my iPad aquarium](./assets/pond.svg)
+
+<details>
+<summary>Meet the snake in my contribution graph</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuwenhan07/yuwenhan07/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yuwenhan07/yuwenhan07/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/yuwenhan07/yuwenhan07/output/github-contribution-grid-snake.svg">
+  <img alt="A snake eating the squares of my GitHub contribution graph" src="https://raw.githubusercontent.com/yuwenhan07/yuwenhan07/output/github-contribution-grid-snake.svg">
 </picture>
+
+</details>
