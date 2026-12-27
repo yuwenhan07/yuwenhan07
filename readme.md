@@ -9,7 +9,7 @@
 I’m **Wenhan Yu**, a master’s student in the School of Artificial Intelligence at **Beihang University** (2026 cohort).<br>
 I’m advised by [Prof. Lei Sha](https://shalei120.github.io/) in the [Language Computing and Sequential Data Analysis Group](https://shalei120.github.io/#group).
 
-My research focuses on **multimodal understanding and reasoning**, **AI agents**, and **trustworthy large language models**. I study how models find evidence for their answers in documents and videos, and how agents detect and correct their own mistakes.
+My research focuses on **multimodal understanding and reasoning**, **AI agents**, and **trustworthy large language models**.
 
 ## Research
 
