@@ -1,12 +1,12 @@
-![Wenhan Yu · 俞文瀚 · Beihang University](./assets/lake.svg)
+![Wenhan Yu · Beihang University](./assets/lake-en.svg)
 
 <p align="center">
-  <a href="./readme_zh.md"><strong>中文</strong></a> &nbsp; · &nbsp;
+  <a href="./readme_zh.md"><strong>Chinese</strong></a> &nbsp; · &nbsp;
   <a href="https://scholar.google.com/citations?user=bp2SG9MAAAAJ">Google Scholar</a> &nbsp; · &nbsp;
   <a href="mailto:yuwenhan@buaa.edu.cn">Email</a>
 </p>
 
-I’m **Wenhan Yu** (俞文瀚), a master’s student in the School of Artificial Intelligence at **Beihang University** (2026 cohort).<br>
+I’m **Wenhan Yu**, a master’s student in the School of Artificial Intelligence at **Beihang University** (2026 cohort).<br>
 I’m advised by [Prof. Lei Sha](https://shalei120.github.io/) in the [Language Computing and Sequential Data Analysis Group](https://github.com/Lesca-Group).
 
 I study **multimodal reasoning and AI agents**. During my internship at **Baidu**, I worked on linking answers to specific figures and passages in scientific papers. My recent work gives coding agents tools to review and revise their own video edits.
@@ -40,7 +40,13 @@ The same question, phrased differently, can turn a correct answer into a halluci
 
 ## Things I build
 
-**[Frame Studio · 映框](https://github.com/yuwenhan07/frame-studio)**  `macOS`  [Windows preview](https://github.com/yuwenhan07/frame-studio/releases/tag/v0.12.0-windows.1)<br>
+**[Zotero Paper Tools](https://github.com/yuwenhan07/zotero-paper-tools)** &nbsp; `2 plugins` &nbsp; [Download](https://github.com/yuwenhan07/zotero-paper-tools/releases/latest)<br>
+I built a sidebar to ask ChatGPT or Codex about a passage without leaving the PDF. Each paper has its own chat. I also fixed a bug in Translate for Zotero that could show a translation in the wrong tab when I switched papers.
+
+**[Lecture Notes](https://github.com/yuwenhan07/buaa-lecture)** &nbsp; `Codex skills` &nbsp; [Try the offline demo](https://github.com/yuwenhan07/buaa-lecture/releases/latest)<br>
+When I miss a step in a derivation, I can jump from my notes to the moment it was explained. I built two skills for Beihang lecture replays and local recordings. Both produce interactive notes, self-tests and editable Xmind maps.
+
+**[Frame Studio](https://github.com/yuwenhan07/frame-studio)**  `macOS`  [Windows preview](https://github.com/yuwenhan07/frame-studio/releases/tag/v0.12.0-windows.1)<br>
 I built a photo framing app that suggests a mat color from the edges of each photo. The Mac version offers 17 templates, per-photo adjustments and local batch export. Here’s the lake above as a stamp, a color palette and a strip of film.
 
 <p align="center">
@@ -48,12 +54,6 @@ I built a photo framing app that suggests a mat color from the edges of each pho
   <a href="./assets/dusk.jpg"><img src="./assets/dusk.jpg" width="32%" alt="Five colors sampled from the sunset illustration"></a>
   <a href="./assets/night.jpg"><img src="./assets/night.jpg" width="32%" alt="Moonlight in a 35 mm film frame"></a>
 </p>
-
-**Wordloom · 词间** &nbsp; `Chrome / Edge`<br>
-When I click a word in a paper or on a web page, a Chinese definition appears just above it. The PDF reader keeps annotations in place as I zoom and can export a marked-up copy.
-
-**Lecture Notes · 听课助手** &nbsp; `Web / Xmind`<br>
-I turn lecture recordings into interactive maps. Each step of a derivation links back to the moment it was explained, so I can replay just the part I missed.
 
 <details>
 <summary><strong>Earlier projects and student resources</strong></summary>

@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Wenhan Yu · Beihang University</title>
+  <desc id="desc">A red sail on a quiet lake below layers of blue mountains. The sun turns into a moon at night.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#d8e8e8"/><stop offset=".39" stop-color="#f7eedb"/><stop offset=".71" stop-color="#ffe1ba"/>
+    </linearGradient>
+    <linearGradient id="wash" x2="1" y2=".08">
+      <stop stop-color="#f6f1e4"/><stop offset=".36" stop-color="#f6f1e4" stop-opacity=".92"/><stop offset=".66" stop-color="#fff2d9" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="night" x2=".08" y2="1">
+      <stop stop-color="#0b1c33"/><stop offset=".37" stop-color="#1c3d54"/><stop offset=".71" stop-color="#628795"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#f1dcc0"/><stop offset=".27" stop-color="#b6ceca"/><stop offset="1" stop-color="#588995"/>
+    </linearGradient>
+    <linearGradient id="deep" x2="0" y2="1">
+      <stop stop-color="#6a93a0"/><stop offset=".26" stop-color="#39677a"/><stop offset="1" stop-color="#0d3247"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#f28055"/><stop offset="1" stop-color="#ffbe77"/></linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#fff1b4" stop-opacity=".95"/><stop offset="1" stop-color="#ffc088" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#effdd8" stop-opacity=".62"/><stop offset="1" stop-color="#aadbdc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="haze" x2="0" y2="1">
+      <stop stop-color="#fffbf5" stop-opacity="0"/><stop offset="1" stop-color="#fff4dc" stop-opacity=".52"/>
+    </linearGradient>
+    <linearGradient id="shore" x2=".25" y2="1">
+      <stop stop-color="#28596a"/><stop offset="1" stop-color="#122e3b"/>
+    </linearGradient>
+    <clipPath id="edge"><rect width="1280" height="320" rx="18"/></clipPath>
+    <path id="pine" d="M0 0l-1-10-6 1 4-4-7 1 6-5-4 1 5-6-4 1 5-6-3 1 4-7-2 1 3-10 3 10-2-1 3 6-2-1 5 7-4-1 5 6-4-1 6 5-7-1 4 4-6-1L1 0Z"/>
+    <g id="grove">
+      <use xlink:href="#pine" transform="translate(0 0) scale(.44)"/>
+      <use xlink:href="#pine" transform="translate(6 1) scale(.73)"/>
+      <use xlink:href="#pine" transform="translate(14 0) scale(.55)"/>
+      <use xlink:href="#pine" transform="translate(24 2) scale(1.08)"/>
+      <use xlink:href="#pine" transform="translate(30 0) scale(.66)"/>
+      <use xlink:href="#pine" transform="translate(37 1) scale(.47)"/>
+      <use xlink:href="#pine" transform="translate(43 1) scale(.77)"/>
+      <use xlink:href="#pine" transform="translate(52 2) scale(.61)"/>
+      <use xlink:href="#pine" transform="translate(58 1) scale(.39)"/>
+    </g>
+    <path id="gull" d="M0 0q7-1 12 5 3-8 15-10-11 5-14 14Q8 3 0 0"/>
+    <path id="star" d="M0-6Q0 0 5 0 0 0 0 6 0 0-5 0 0 0 0-6"/>
+    <pattern id="stars" width="367" height="149" patternUnits="userSpaceOnUse" fill="#fff7d4">
+      <circle cx="42" cy="75" r="1.1"/><circle cx="104" cy="32" r="1.5"/><circle cx="153" cy="24" r=".85"/><circle cx="210" cy="98" r="1.3"/><circle cx="223" cy="111" r=".84"/><circle cx="51" cy="103" r=".74"/><circle cx="68" cy="94" r="1.15"/><circle cx="319" cy="44" r="1.1"/><circle cx="280" cy="77" r=".8"/><circle cx="293" cy="8" r=".92"/><circle cx="194" cy="49" r=".8"/><circle cx="362" cy="91" r=".85"/>
+    </pattern>
+    <pattern id="ripples" width="216" height="39" patternUnits="userSpaceOnUse">
+      <path d="M14 4h31m28 0h5m43 21h46m5 0h13M82 8h28M60 17h19m107-4h13M3 34h7m9 0h51m26-5h6m18 7h27m11-26h9" stroke="#fbf6df" stroke-opacity=".39" stroke-width="1.15" stroke-linecap="round"/>
+      <path d="M23 22h19m93-6h19m-87 9h25m102-18h11" stroke="#193948" stroke-opacity=".22"/>
+    </pattern>
+    <style>
+      .sky{fill:url(#sky)} .light{fill:url(#halo)} .disc{fill:url(#sun)} .stars{opacity:0}
+      .far{fill:#c8bcaa} .middle{fill:#93abab} .ridge{fill:#5c8991} .hill{fill:#366879} .bank{fill:url(#shore)}
+      .lake{fill:url(#water)} .ink{fill:#173b46} .cloud{fill:#fffaf0;opacity:.62} .mist{fill:url(#haze)}
+      .flicker{stroke:#fff0bc} .birds{fill:#3a5660}
+      @media (prefers-color-scheme:dark){
+        .sky{fill:url(#night)} .day{opacity:0} .stars{opacity:.85} .light{fill:url(#glow)} .disc{fill:#fff1c9}
+        .far{fill:#547385} .middle{fill:#375c73} .ridge{fill:#254a63} .hill{fill:#14374e} .bank{fill:#091f32}
+        .lake{fill:url(#deep)} .ink{fill:#f8f0dc} .cloud{opacity:.14} .mist{opacity:.19}
+        .flicker{stroke:#d9f0e9} .birds{fill:#d6e7eb}
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect class="sky" width="1280" height="320"/>
+    <rect class="day" width="1280" height="320" fill="url(#wash)"/>
+    <g class="stars" fill="#fef4d5">
+      <path fill="url(#stars)" d="M0 0h1280v164H564V54H0Z"/>
+      <use xlink:href="#star" x="665" y="59"/><use xlink:href="#star" x="1051" y="75"/><use xlink:href="#star" x="820" y="27"/>
+      <path d="M766 22l-74 35 27-11z" opacity=".74"/>
+    </g>
+    <circle class="light" cx="921" cy="112" r="172"/>
+    <circle class="disc" cx="921" cy="112" r="54"/>
+    <g class="cloud">
+      <path d="M722 121q56-4 81-12 15-4 38 0 31 4 103 6-34 6-109 5zM906 134q63-6 99-1t123-1q-59 12-135 8Z"/>
+      <path d="M1011 74q34-2 47-6 8-4 30-2l69 6-92 4zM444 166q57-5 100-15 32-6 58 3l33 7-110 7z"/>
+    </g>
+    <g class="birds">
+      <use xlink:href="#gull" transform="translate(718 86) rotate(-9) scale(.84)"/>
+      <use xlink:href="#gull" transform="translate(746 69) rotate(14) scale(.65)"/>
+      <use xlink:href="#gull" transform="translate(772 83) rotate(-6) scale(.42)"/>
+      <use xlink:href="#gull" transform="translate(699 108) rotate(4) scale(.39)"/>
+    </g>
+    <!-- Four ridgelines recede into the light. -->
+    <path class="far" d="M319 252l105-22 92-19 34-7 56-33 41-5 29-12 40 4 54-24 13 1 26-9 22 9 26 16 23 1 39 19 21-8 21-15 39-11 33-18 21 3 26-3 14-12 18 1 37-30 44 27 78-7v158Z"/>
+    <path class="mist" d="M0 124h1280v120H320z"/>
+    <path class="middle" d="M310 249q104-8 153-18t69-15l43-20 18-7 13-4 26-17 21-9 23-15 11-2 34-20 11 5 36 28 33 7 27 18 47 9 19 10 69-25 31-11 38-15 28-17 33-15 31 7 75-52 24 9 57-24v194z"/>
+    <path class="mist" d="M0 137h1280v114H355z"/>
+    <path class="ridge" d="M246 250l63-8 58-10 51-3 41-6 34 2 63-8 32-7 53-19 27-15 20-6 32-15 17 3 11 6 20-1 26 15 11 1 25 14 39 8 45 15 19 20h-645z"/>
+    <path class="ridge" d="M843 229l77-16 51-21 38-6 36-15 44-22 27-5 12-10 33-10 21-18 14 1 30-16 54-41v198z"/>
+    <path class="mist" d="M0 178h1280v72H0z"/>
+    <path class="lake" d="M0 228h1280v92H0z"/>
+    <path fill="url(#ripples)" d="M0 228h1280v92H0z"/>
+    <path class="ridge" opacity=".25" d="M420 228l127 32 189-4 102-28zm552 0 85 14 106 24 117 3v-41z"/>
+    <path class="hill" d="M0 203q35 9 70 19l66 8 61 9 19 10H0zM384 236l87-6 57-11 39-1 52-13 39-13 23-2 22-7 18 1 29-7 32 16 16 3 39 15 41 7 53 10-147 2-169 8z"/>
+    <path class="hill" d="M940 235l67-14 46-18 39-23 26-6 30-13 7-7 25-6 31-14 16-10 53-10v127z"/>
+    <path d="M0 253l154-2 92 9 80-1m19-14 29-2 181-2m62 0h52m340 4 130-1" fill="none" stroke="#f7e7cb" stroke-width="1.4" opacity=".65"/>
+    <g class="flicker" stroke-linecap="round" fill="none">
+      <path d="M877 230h77m-56 4h31m5 0h23m-66 5h45m-15 4h27m-44 4h14m-38 6h60m-27 6h43m-71 5h18m11 4h27m-52 7h41m-19 7h37m-59 7h14m7 9h16m-46 6h42" stroke-width="2.2" opacity=".86"/>
+      <path d="M865 246h30m34 4h36m-85 9h22m47 10h28m-105 14h22m69 8h17m-42 18h33m-80 2h16"/>
+    </g>
+    <!-- A two-masted junk and its broken reflection. -->
+    <g transform="translate(811 265)">
+      <path d="M-79 1h136m-104 3h69" fill="none" stroke="#f8eed9" stroke-width="1.5"/>
+      <path d="M-29 6h47l-16 4h-19zm-13 9h46l-18 2h-20zm21 8h22l-10 2h-13zm14 8H5l-9 2z" fill="#ce6041" opacity=".58"/>
+      <path d="M-49-8q36 6 88-2L25 0h-55z" fill="#172f3a"/>
+      <path d="M-8-6v-67M16-7v-48" fill="none" stroke="#472d26" stroke-width="1.6"/>
+      <path d="M-8-70Q-37-43-38-14L-5-9Q-11-44-8-70" fill="#d44528"/>
+      <path d="M16-51Q39-29 29-14l-24 4Q17-29 16-51" fill="#f2763d"/>
+      <path d="M-14-61l6 2m-16 9 16 3m-23 8 23 4m-28 8 29 4m23-16 10-2M13-28l18-3M9-18l22-4" fill="none" stroke="#81372f" stroke-width="1.2" opacity=".72"/>
+      <path d="M-9-74l-18 3 18 2z" fill="#eb5a30"/>
+    </g>
+    <g class="bank">
+      <path d="M0 230L39 242 76 251 122 260 175 272 218 281 272 294 330 298 421 320H0ZM1280 169L1225 187 1179 200 1125 220 1065 247 1011 266 1182 271 1280 293Z"/>
+      <use xlink:href="#grove" transform="translate(-26 244) scale(1.38)"/>
+      <use xlink:href="#grove" transform="translate(36 252) skewY(16) scale(1.08)"/>
+      <use xlink:href="#grove" transform="translate(94 268) skewY(9) scale(.94)"/>
+      <use xlink:href="#grove" transform="translate(145 278) skewY(7) scale(.63)"/>
+      <use xlink:href="#grove" transform="translate(179 282) skewY(10) scale(.5)"/>
+      <use xlink:href="#grove" transform="translate(214 287) skewY(9) scale(.29)"/>
+      <use xlink:href="#grove" transform="translate(1053 258) skewY(-13) scale(.54)"/>
+      <use xlink:href="#grove" transform="translate(1087 250) skewY(-14) scale(.78)"/>
+      <use xlink:href="#grove" transform="translate(1127 237) skewY(-14) scale(1.24)"/>
+      <use xlink:href="#grove" transform="translate(1186 220) skewY(-12) scale(1.55)"/>
+      <use xlink:href="#grove" transform="translate(1231 198) skewY(-14) scale(2.75)"/>
+      <path opacity=".46" d="M1056 271l81 3-18 3 88 6-21 2 43 6-26 2 61 9-37 3 53 11v-36z"/>
+    </g>
+    <g id="signature" class="ink" transform="translate(0 -10)">
+      <text x="66" y="145" font-family="Georgia,'Times New Roman','Liberation Serif',serif" font-size="103" letter-spacing="-4">Wenhan Yu</text>
+      <text x="75" y="194" font-family="Arial,Helvetica,sans-serif" font-weight="500" font-size="17" letter-spacing="2.1">AI RESEARCH</text>
+      <g transform="translate(224 169) rotate(-4 18 18)">
+        <rect width="36" height="36" rx="7" fill="#c64930"/>
+        <path d="M6 19Q15 5 24 17l6-5-1 6 1 7-6-5Q14 30 6 19Z" stroke="#fff6e3" fill="none" stroke-width="2.2" stroke-linejoin="round"/>
+        <circle cx="13" cy="18" r="1.8" fill="#fff6e3"/>
+      </g>
+      <path d="M280 187h32v1h-32z" opacity=".6"/>
+      <text x="330" y="194" font-family="Arial,Helvetica,sans-serif" font-weight="500" font-size="18" letter-spacing="2.45">BEIHANG UNIVERSITY</text>
+    </g>
+  </g>
+</svg>

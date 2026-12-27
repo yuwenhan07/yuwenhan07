@@ -40,6 +40,12 @@ VIVID 让编程智能体查看素材、剪辑并回看成片。接入 VIVID 后�
 
 ## 个人开发
 
+**[Zotero 论文阅读工具](https://github.com/yuwenhan07/zotero-paper-tools)** &nbsp; `两款插件` &nbsp; [下载安装包](https://github.com/yuwenhan07/zotero-paper-tools/releases/latest)<br>
+读论文时，我习惯选中一段原文，在右侧栏里直接问 ChatGPT 或 Codex。每篇论文都保留自己的对话。我还修复了 Translate for Zotero 的划词翻译问题，切换论文时，迟到的译文也会留在原来的选区。
+
+**[听课助手](https://github.com/yuwenhan07/buaa-lecture)** &nbsp; `Codex 技能` &nbsp; [免登录演示](https://github.com/yuwenhan07/buaa-lecture/releases/latest)<br>
+复习时，推导中间有一步没看懂，我就点一下笔记里的时间，回到老师讲这一步的地方。两套技能分别处理智学北航回放和本地录像，能把一节课整理成交互式导图、分步讲解和自测题，还能导出可编辑的 Xmind 文件。
+
 **[映框 · Frame Studio](https://github.com/yuwenhan07/frame-studio)**  `macOS`  [Windows 预览](https://github.com/yuwenhan07/frame-studio/releases/tag/v0.12.0-windows.1)<br>
 我做了一个能为照片选纸色的装裱工具。映框根据照片边缘的颜色和明暗推荐卡纸，支持逐张微调和本地批量导出。我从 Mac 版的 17 款模板里选了三款，把页首那片湖做成了邮票、色卡和胶片。
 
@@ -48,12 +54,6 @@ VIVID 让编程智能体查看素材、剪辑并回看成片。接入 VIVID 后�
   <a href="./assets/dusk.jpg"><img src="./assets/dusk.jpg" width="32%" alt="暮色，从画面提取五种颜色的圆形色卡"></a>
   <a href="./assets/night.jpg"><img src="./assets/night.jpg" width="32%" alt="月夜，35 毫米胶片画框"></a>
 </p>
-
-**词间 · Wordloom** &nbsp; `Chrome / Edge`<br>
-读英文网页或论文时，点一下生词，就能在原词上方看到符合语境的中文释义。标注会跟随 PDF 缩放，也能随原文导出。
-
-**听课助手 · Lecture Notes** &nbsp; `Web / Xmind`<br>
-把课堂回放整理成交互式思维导图。复习时，如果推导中间有一步没看懂，点一下时间就能回到老师讲这一步的地方。
 
 <details>
 <summary><strong>早期项目与北航学习资源</strong></summary>
