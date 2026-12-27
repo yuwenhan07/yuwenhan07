@@ -28,9 +28,8 @@ VIVID 让编程智能体查看素材、剪辑并回看成片。接入 VIVID 后�
 **[Hallucination-R1](https://arxiv.org/abs/2609.21227 "Hallucination-R1 · Robustness-Oriented Paraphrase Generation for Factual Consistency")** &nbsp; `预印本 · 2026` &nbsp; AIJ 在审<br>
 同一个问题，为什么换个说法就答错了？我们训练模型在保留原意的前提下改写问题，找出容易引发事实性幻觉的问法。
 
-**[Agent-Aware Policy Optimization: Incentive-Shaping Rewards for Solver–Verifier Reinforcement Learning](https://openreview.net/forum?id=ED773Vh5qM)**<br>
-[Yuxuan Wu](https://openreview.net/profile?id=~Yuxuan_Wu8)、**[Wenhan Yu](https://openreview.net/profile?id=~Wenhan_Yu1)**、[Zhaoxi Zhang](https://openreview.net/profile?id=~Zhaoxi_Zhang5)、[Chenxi Miao](https://openreview.net/profile?id=~Chenxi_Miao1)、[Jian Peng](https://openreview.net/profile?id=~Jian_Peng9)、[Liwei Qian](https://openreview.net/profile?id=~Liwei_Qian2)、[Xin Pei](https://openreview.net/profile?id=~Xin_Pei2)、[Xin Wang](https://openreview.net/profile?id=~Xin_Wang91)、[Shaoting Tang](https://openreview.net/profile?id=~Shaoting_Tang1)<br>
-一个智能体负责解题，另一个负责验证。我们研究奖励设计如何影响它们各自的行为。 [PDF](https://openreview.net/pdf?id=ED773Vh5qM)（需访问权限）
+**[Agent-Aware Policy Optimization](https://openreview.net/forum?id=ED773Vh5qM "Agent-Aware Policy Optimization: Incentive-Shaping Rewards for Solver–Verifier Reinforcement Learning · AAMAS 2027 Findings 已录用")** &nbsp; `AAMAS 2027 · Findings` &nbsp; [PDF（需权限）](https://openreview.net/pdf?id=ED773Vh5qM)<br>
+一个智能体负责解题，另一个负责验证。我们研究奖励设计如何影响它们各自的行为。
 
 **[CMRAG](https://arxiv.org/abs/2509.02123 "CMRAG · Co-modality-based visual document retrieval and question answering")** &nbsp; `ICLR 2026 Workshop on Multimodal Intelligence` &nbsp; [代码](https://github.com/WangWarrenChen/CMRAG)<br>
 同时利用页面图像和解析出的文本，检索能回答问题的文档。

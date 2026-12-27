@@ -28,9 +28,8 @@ Can a model plan a route if it picked the wrong landmark? We traced errors acros
 **[Hallucination-R1](https://arxiv.org/abs/2609.21227 "Hallucination-R1 · Robustness-Oriented Paraphrase Generation for Factual Consistency")** &nbsp; `Preprint · 2026` &nbsp; Under review at AIJ<br>
 The same question, phrased differently, can turn a correct answer into a hallucination. We trained a model to generate paraphrases that reveal this inconsistency without changing the meaning.
 
-**[Agent-Aware Policy Optimization: Incentive-Shaping Rewards for Solver–Verifier Reinforcement Learning](https://openreview.net/forum?id=ED773Vh5qM)**<br>
-[Yuxuan Wu](https://openreview.net/profile?id=~Yuxuan_Wu8), **[Wenhan Yu](https://openreview.net/profile?id=~Wenhan_Yu1)**, [Zhaoxi Zhang](https://openreview.net/profile?id=~Zhaoxi_Zhang5), [Chenxi Miao](https://openreview.net/profile?id=~Chenxi_Miao1), [Jian Peng](https://openreview.net/profile?id=~Jian_Peng9), [Liwei Qian](https://openreview.net/profile?id=~Liwei_Qian2), [Xin Pei](https://openreview.net/profile?id=~Xin_Pei2), [Xin Wang](https://openreview.net/profile?id=~Xin_Wang91), [Shaoting Tang](https://openreview.net/profile?id=~Shaoting_Tang1)<br>
-We study how to reward one agent for solving a problem and another for checking the answer. [PDF](https://openreview.net/pdf?id=ED773Vh5qM) (restricted access)
+**[Agent-Aware Policy Optimization](https://openreview.net/forum?id=ED773Vh5qM "Agent-Aware Policy Optimization: Incentive-Shaping Rewards for Solver–Verifier Reinforcement Learning · Accepted to AAMAS 2027 Findings")** &nbsp; `AAMAS 2027 · Findings` &nbsp; [PDF (restricted)](https://openreview.net/pdf?id=ED773Vh5qM)<br>
+We study how to reward one agent for solving a problem and another for checking the answer.
 
 **[CMRAG](https://arxiv.org/abs/2509.02123 "CMRAG · Co-modality-based visual document retrieval and question answering")** &nbsp; `ICLR 2026 Workshop on Multimodal Intelligence` &nbsp; [Code](https://github.com/WangWarrenChen/CMRAG)<br>
 We combine signals from page images and extracted text to find relevant documents.
