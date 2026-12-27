@@ -43,7 +43,7 @@ The same question, phrased differently, can turn a correct answer into a halluci
 **[Zotero Paper Tools](https://github.com/yuwenhan07/zotero-paper-tools)** &nbsp; `2 plugins` &nbsp; [Download](https://github.com/yuwenhan07/zotero-paper-tools/releases/latest)<br>
 I built a sidebar to ask ChatGPT or Codex about a passage without leaving the PDF. Each paper has its own chat. I also fixed a bug in Translate for Zotero that could show a translation in the wrong tab when I switched papers.
 
-**[Lecture Notes](https://github.com/yuwenhan07/buaa-lecture)** &nbsp; `Codex skills` &nbsp; [Try the offline demo](https://github.com/yuwenhan07/buaa-lecture/releases/latest)<br>
+**[Lecture Notes](https://github.com/yuwenhan07/buaa-lecture)** &nbsp; `Codex skills` &nbsp; [Offline demo](https://github.com/yuwenhan07/buaa-lecture/releases/latest)<br>
 When I miss a step in a derivation, I can jump from my notes to the moment it was explained. I built two skills for Beihang lecture replays and local recordings. Both produce interactive notes, self-tests and editable Xmind maps.
 
 **[Frame Studio](https://github.com/yuwenhan07/frame-studio)**  `macOS`  [Windows preview](https://github.com/yuwenhan07/frame-studio/releases/tag/v0.12.0-windows.1)<br>
