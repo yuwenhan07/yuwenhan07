@@ -7,7 +7,7 @@
 </p>
 
 我是**俞文瀚**，北京航空航天大学人工智能学院 **2026 级硕士研究生**。<br>
-我在[语言计算与序列分析组](https://github.com/Lesca-Group)做研究，导师是[沙磊教授](https://shalei120.github.io/)。
+我在[语言计算与序列分析组](https://shalei120.github.io/#group)做研究，导师是[沙磊教授](https://shalei120.github.io/)。
 
 我关注**多模态推理与智能体**。在**百度**实习时，我研究如何让模型指出论文中支持答案的图表和段落。最近，我在做视频剪辑智能体，让它回看自己剪出的片子，找出问题再动手修改。
 
@@ -16,27 +16,27 @@
 **[SciEGQA](https://arxiv.org/abs/2511.15090 "SciEGQA · A Dataset for Scientific Evidence-Grounded Question Answering and Reasoning · Accepted to the KDD 2027 Datasets and Benchmarks Track")** &nbsp; `KDD 2027 · D&B` &nbsp; [示例](https://yuwenhan07.github.io/SciEGQA-project/#examples) · [代码](https://github.com/yuwenhan07/SciEGQA)<br>
 模型答对了，依据也找对了吗？我们在论文原页上框出支持答案的区域，用 [1,623 组问答](https://huggingface.co/datasets/Yuwh07/SciEGQA-Bench)分别评估模型能否答对问题、找准证据。
 
-**[VIVID](https://arxiv.org/abs/2611.20688 "VIVID · A Visual Harness for Agentic Video Editing")** &nbsp; `预印本 · 2026` &nbsp; [代码](https://github.com/yuwenhan07/VIVID) · [剪辑案例](https://github.com/yuwenhan07/VIVID#results)<br>
+**[VIVID](https://arxiv.org/abs/2611.20688 "VIVID · A Visual Harness for Agentic Video Editing")** &nbsp; `预印本 · 2026` &nbsp; CVPR 2027 在审 &nbsp; [代码](https://github.com/yuwenhan07/VIVID) · [剪辑案例](https://github.com/yuwenhan07/VIVID#results)<br>
 VIVID 让编程智能体查看素材、剪辑并回看成片。接入 VIVID 后，无需额外训练，Codex 在 AgenticVBench 的 100 项任务上平均得分从 **38.4% 提升到 58.6%**。
 
 **[MSLR](https://arxiv.org/abs/2511.07979 "Benchmarking Multi-Step Legal Reasoning and Analyzing Chain-of-Thought Effects in Large Language Models")** &nbsp; `IP&M · 2027` &nbsp; [期刊](https://doi.org/10.1016/j.ipm.2026.105030 "Information Processing & Management · Vol. 64, Issue 1 · January 2027") · [代码与数据](https://github.com/yuwenhan07/MSLR-Bench)<br>
 判决结果相同，推理过程也可能完全不同。我们用 1,389 份中文内幕交易裁判文书，逐步检查模型如何识别争点、选择规则并分析案情。
 
-**[Video-MSR](https://arxiv.org/abs/2601.09430 "Video-MSR · Benchmarking Multi-hop Spatial Reasoning Capabilities of MLLMs")** &nbsp; `预印本 · 2026`<br>
+**[Video-MSR](https://arxiv.org/abs/2601.09430 "Video-MSR · Benchmarking Multi-hop Spatial Reasoning Capabilities of MLLMs")** &nbsp; `预印本 · 2026` &nbsp; ICML 2027 在审<br>
 在 3,052 段室内视频中，我们追踪多步空间推理的错误。比如第一步就认错了参照物，后面的定位和路线判断会怎样受影响？
 
-**[Hallucination-R1](https://arxiv.org/abs/2609.21227 "Hallucination-R1 · Robustness-Oriented Paraphrase Generation for Factual Consistency")** &nbsp; `预印本 · 2026`<br>
+**[Hallucination-R1](https://arxiv.org/abs/2609.21227 "Hallucination-R1 · Robustness-Oriented Paraphrase Generation for Factual Consistency")** &nbsp; `预印本 · 2026` &nbsp; AIJ 在审<br>
 同一个问题，为什么换个说法就答错了？我们训练模型在保留原意的前提下改写问题，找出容易引发事实性幻觉的问法。
 
-<details>
-<summary><strong>另两篇关于检索的合作论文</strong></summary>
+**[Agent-Aware Policy Optimization: Incentive-Shaping Rewards for Solver–Verifier Reinforcement Learning](https://openreview.net/forum?id=ED773Vh5qM)**<br>
+[Yuxuan Wu](https://openreview.net/profile?id=~Yuxuan_Wu8)、**[Wenhan Yu](https://openreview.net/profile?id=~Wenhan_Yu1)**、[Zhaoxi Zhang](https://openreview.net/profile?id=~Zhaoxi_Zhang5)、[Chenxi Miao](https://openreview.net/profile?id=~Chenxi_Miao1)、[Jian Peng](https://openreview.net/profile?id=~Jian_Peng9)、[Liwei Qian](https://openreview.net/profile?id=~Liwei_Qian2)、[Xin Pei](https://openreview.net/profile?id=~Xin_Pei2)、[Xin Wang](https://openreview.net/profile?id=~Xin_Wang91)、[Shaoting Tang](https://openreview.net/profile?id=~Shaoting_Tang1)<br>
+一个智能体负责解题，另一个负责验证。我们研究奖励设计如何影响它们各自的行为。 [PDF](https://openreview.net/pdf?id=ED773Vh5qM)（需访问权限）
 
-- **[CMRAG](https://arxiv.org/abs/2509.02123 "CMRAG · Co-modality-based visual document retrieval and question answering")** · ICLR 2026 Workshop on Multimodal Intelligence · [代码](https://github.com/WangWarrenChen/CMRAG)<br>
-  同时利用页面图像和解析出的文本，检索能回答问题的文档。
-- **[MVRAG](https://arxiv.org/abs/2404.12879 "Unlocking Multi-View Insights in Knowledge-Dense Retrieval-Augmented Generation")** · [IEEE TASLP 2025](https://doi.org/10.1109/TASLPRO.2025.3622944)<br>
-  从不同的专业视角改写同一个检索问题，用于查找相关的法律案例和医学病例。
+**[CMRAG](https://arxiv.org/abs/2509.02123 "CMRAG · Co-modality-based visual document retrieval and question answering")** &nbsp; `ICLR 2026 Workshop on Multimodal Intelligence` &nbsp; [代码](https://github.com/WangWarrenChen/CMRAG)<br>
+同时利用页面图像和解析出的文本，检索能回答问题的文档。
 
-</details>
+**[MVRAG](https://arxiv.org/abs/2404.12879 "Unlocking Multi-View Insights in Knowledge-Dense Retrieval-Augmented Generation")** &nbsp; `IEEE TASLP · 2025` &nbsp; [期刊](https://doi.org/10.1109/TASLPRO.2025.3622944)<br>
+从不同的专业视角改写同一个检索问题，用于查找相关的法律案例和医学病例。
 
 ## 个人开发
 
