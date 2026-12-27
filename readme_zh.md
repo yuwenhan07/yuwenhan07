@@ -67,13 +67,6 @@ VIVID 让编程智能体查看素材、剪辑并回看成片。接入 VIVID 后�
 
 </details>
 
-## 研究之外
-
-**洄游 · Aquarium** &nbsp; `iPad / Metal`<br>
-我给 iPad 做了一缸安静的鱼。撒几颗饵，看金鱼转身、用胸鳍减速，再慢慢浮到水面。页首印章里的那条小鱼，在这里也有了同伴。
-
-![为主页画的一方小池塘，灵感来自我做的 iPad 鱼缸「洄游」](./assets/pond.svg)
-
 <details>
 <summary>贡献图里还住着一条贪吃蛇</summary>
 

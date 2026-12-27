@@ -67,13 +67,6 @@ I studied Information and Computing Science in Beihang’s Strong Foundation Pro
 
 </details>
 
-## After hours
-
-**Aquarium · 洄游** &nbsp; `iPad / Metal`<br>
-I built a quiet aquarium for my iPad. Drop in a few pellets and watch a goldfish turn, slow down with its fins and rise to the surface. The fish in the red seal next to my name has company down here.
-
-![A miniature pond drawn for this page, inspired by my iPad aquarium](./assets/pond.svg)
-
 <details>
 <summary>Meet the snake in my contribution graph</summary>
 
